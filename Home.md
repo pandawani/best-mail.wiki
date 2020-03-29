@@ -17,13 +17,14 @@ Welcome to the best-mail wiki!
 |------|----|-------|
 |title|text|null: false|
 |text|text|null: false|
+|message|text|null: false|
 |user|references|null: false, foreign_key: true|
 ### Association
 - belongs_to :user
 - has_many :comments
 - has_many :posts_tags
 - has_many  :tags,  through:  :posts_tags
-- has_many :favirites
+- has_many :favorites
 
 ## tagsテーブル
 |Column|Type|Options|
